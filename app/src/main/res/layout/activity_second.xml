@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".SecondActivity"
+    android:padding="50dp"
+   >
+<TextView
+    android:id="@+id/txvfirstText"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:text="Second Activity"
+    android:textSize="28dp"/>
+
+    <TextView
+        android:id="@+id/txvSecondText"
+        android:layout_below="@id/txvfirstText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Another Activity"
+        android:textSize="28dp"/>
+
+    <TextView
+        android:id="@+id/txvThirdText"
+        android:layout_below="@id/txvfirstText"
+        android:layout_toEndOf="@id/txvfirstText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Third text"
+        android:textSize="28dp"/>
+
+    <EditText
+        android:layout_marginTop="100dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint = "Edit Text"/>
+
+    <EditText
+        android:id="@+id/firstText"
+        android:layout_marginTop="150dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:hint="Enter Age"
+        />
+    <EditText
+        android:id="@+id/secondText"
+        android:layout_toRightOf="@id/firstText"
+        android:layout_marginTop="150dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:hint="Enter id"/>
+    <EditText
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="200dp"
+        android:hint="phone"/>
+    <Spinner
+        android:id="@+id/left"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:entries="@array/dropDown"
+        android:layout_marginTop="250dp"/>
+
+<RadioGroup
+    android:layout_marginTop="250dp"
+    android:layout_toEndOf="@id/left"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:text="Gender: ">
+    <RadioButton
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Male"/>
+    <RadioButton
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Female"/>
+</RadioGroup>
+
+    <Button
+        android:layout_marginTop="400dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Submit">
+
+    </Button>
+
+</RelativeLayout>

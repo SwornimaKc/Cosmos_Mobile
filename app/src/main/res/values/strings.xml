@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">COSMOS_MOBILE</string>
+
+
+    <string-array name="myDropDown">
+        <item>Select Course</item>
+        <item>BCE</item>
+        <item>BIT</item>
+        <item>CSIT</item>
+        <item>BCA</item>
+    </string-array>
+
+    <string-array name="dropDown">
+        <item>hobby</item>
+        <item>Dance</item>
+        <item>sing</item>
+    </string-array>
+
+    <string name="profile">Profile</string>
+    <string name="courses">Courses</string>
+    <string name="attendance">Attendance</string>
+    <string name="result">Results</string>
+    <string name="reg">Registration Form</string>
+    <string name="notify">Show Notification</string>
+    <string name="stop">Stop Service</string>
+
+
+</resources>
